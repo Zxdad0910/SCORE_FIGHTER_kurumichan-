@@ -1,0 +1,4093 @@
+{
+ "source": "demo",
+ "user": {
+  "name": "示例同学",
+  "clazz": "高二(3)班",
+  "school": "示例中学",
+  "grade": "高二"
+ },
+ "exams": [
+  {
+   "examName": "第1次月考 · 示例",
+   "examCreateDateTime": "2025-09-18 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 109,
+     "standardScore": 150,
+     "classRank": 18,
+     "gradeRank": 119,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 42,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 28,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 109,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 105,
+     "standardScore": 150,
+     "classRank": 23,
+     "gradeRank": 151,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 40,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 26,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 105,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 118,
+     "standardScore": 150,
+     "classRank": 15,
+     "gradeRank": 106,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 48,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 31,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 118,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 59,
+     "standardScore": 100,
+     "classRank": 28,
+     "gradeRank": 184,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 25,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 14,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 59,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 70,
+     "standardScore": 100,
+     "classRank": 24,
+     "gradeRank": 143,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 29,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 19,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 70,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 64,
+     "standardScore": 100,
+     "classRank": 25,
+     "gradeRank": 173,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 25,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 16,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 64,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 525,
+     "standardScore": 750,
+     "classRank": 18,
+     "gradeRank": 120
+    }
+   ]
+  },
+  {
+   "examName": "第2次月考 · 示例",
+   "examCreateDateTime": "2025-09-28 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 106,
+     "standardScore": 150,
+     "classRank": 19,
+     "gradeRank": 139,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 41,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 25,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 106,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 106,
+     "standardScore": 150,
+     "classRank": 20,
+     "gradeRank": 132,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 40,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 24,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 106,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 118,
+     "standardScore": 150,
+     "classRank": 19,
+     "gradeRank": 111,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 47,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 27,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 118,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 62,
+     "standardScore": 100,
+     "classRank": 23,
+     "gradeRank": 175,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 24,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 13,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 62,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 65,
+     "standardScore": 100,
+     "classRank": 22,
+     "gradeRank": 149,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 27,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 17,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 65,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 71,
+     "standardScore": 100,
+     "classRank": 23,
+     "gradeRank": 126,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 27,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 19,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 71,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 528,
+     "standardScore": 750,
+     "classRank": 18,
+     "gradeRank": 118
+    }
+   ]
+  },
+  {
+   "examName": "第3次月考 · 示例",
+   "examCreateDateTime": "2025-10-04 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 105,
+     "standardScore": 150,
+     "classRank": 19,
+     "gradeRank": 146,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 42,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 28,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 105,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 106,
+     "standardScore": 150,
+     "classRank": 18,
+     "gradeRank": 123,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 43,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 30,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 106,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 125,
+     "standardScore": 150,
+     "classRank": 13,
+     "gradeRank": 86,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 52,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 34,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 125,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 60,
+     "standardScore": 100,
+     "classRank": 30,
+     "gradeRank": 186,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 23,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 16,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 60,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 68,
+     "standardScore": 100,
+     "classRank": 23,
+     "gradeRank": 129,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 26,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 19,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 68,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 69,
+     "standardScore": 100,
+     "classRank": 19,
+     "gradeRank": 146,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 29,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 16,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 69,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 533,
+     "standardScore": 750,
+     "classRank": 17,
+     "gradeRank": 116
+    }
+   ]
+  },
+  {
+   "examName": "第4次月考 · 示例",
+   "examCreateDateTime": "2025-10-16 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 108,
+     "standardScore": 150,
+     "classRank": 20,
+     "gradeRank": 140,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 44,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 28,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 108,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 115,
+     "standardScore": 150,
+     "classRank": 20,
+     "gradeRank": 97,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 45,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 27,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 115,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 117,
+     "standardScore": 150,
+     "classRank": 19,
+     "gradeRank": 105,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 47,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 27,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 117,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 59,
+     "standardScore": 100,
+     "classRank": 26,
+     "gradeRank": 182,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 24,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 16,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 59,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 71,
+     "standardScore": 100,
+     "classRank": 19,
+     "gradeRank": 123,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 28,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 19,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 71,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 69,
+     "standardScore": 100,
+     "classRank": 19,
+     "gradeRank": 135,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 28,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 17,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 69,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 539,
+     "standardScore": 750,
+     "classRank": 17,
+     "gradeRank": 113
+    }
+   ]
+  },
+  {
+   "examName": "第5次月考 · 示例",
+   "examCreateDateTime": "2025-10-21 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 113,
+     "standardScore": 150,
+     "classRank": 15,
+     "gradeRank": 113,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 45,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 30,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 113,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 111,
+     "standardScore": 150,
+     "classRank": 20,
+     "gradeRank": 128,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 46,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 29,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 111,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 117,
+     "standardScore": 150,
+     "classRank": 14,
+     "gradeRank": 112,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 49,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 27,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 117,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 53,
+     "standardScore": 100,
+     "classRank": 30,
+     "gradeRank": 190,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 22,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 12,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 53,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 73,
+     "standardScore": 100,
+     "classRank": 20,
+     "gradeRank": 113,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 30,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 16,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 73,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 74,
+     "standardScore": 100,
+     "classRank": 21,
+     "gradeRank": 133,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 31,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 17,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 74,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 541,
+     "standardScore": 750,
+     "classRank": 17,
+     "gradeRank": 111
+    }
+   ]
+  },
+  {
+   "examName": "第6次月考 · 示例",
+   "examCreateDateTime": "2025-11-01 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 119,
+     "standardScore": 150,
+     "classRank": 15,
+     "gradeRank": 86,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 47,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 28,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 119,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 112,
+     "standardScore": 150,
+     "classRank": 20,
+     "gradeRank": 129,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 43,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 29,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 112,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 129,
+     "standardScore": 150,
+     "classRank": 10,
+     "gradeRank": 82,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 50,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 32,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 129,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 61,
+     "standardScore": 100,
+     "classRank": 28,
+     "gradeRank": 168,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 25,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 17,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 61,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 76,
+     "standardScore": 100,
+     "classRank": 17,
+     "gradeRank": 103,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 32,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 19,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 76,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 75,
+     "standardScore": 100,
+     "classRank": 18,
+     "gradeRank": 116,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 29,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 21,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 75,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 572,
+     "standardScore": 750,
+     "classRank": 14,
+     "gradeRank": 95
+    }
+   ]
+  },
+  {
+   "examName": "第7次月考 · 示例",
+   "examCreateDateTime": "2025-11-10 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 122,
+     "standardScore": 150,
+     "classRank": 13,
+     "gradeRank": 79,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 48,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 32,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 122,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 124,
+     "standardScore": 150,
+     "classRank": 16,
+     "gradeRank": 71,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 49,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 33,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 124,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 121,
+     "standardScore": 150,
+     "classRank": 17,
+     "gradeRank": 81,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 50,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 28,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 121,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 61,
+     "standardScore": 100,
+     "classRank": 29,
+     "gradeRank": 184,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 23,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 14,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 61,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 74,
+     "standardScore": 100,
+     "classRank": 17,
+     "gradeRank": 127,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 31,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 18,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 74,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 78,
+     "standardScore": 100,
+     "classRank": 14,
+     "gradeRank": 92,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 32,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 19,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 78,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 580,
+     "standardScore": 750,
+     "classRank": 14,
+     "gradeRank": 91
+    }
+   ]
+  },
+  {
+   "examName": "第8次月考 · 示例",
+   "examCreateDateTime": "2025-11-18 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 127,
+     "standardScore": 150,
+     "classRank": 10,
+     "gradeRank": 87,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 51,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 33,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 127,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 128,
+     "standardScore": 150,
+     "classRank": 9,
+     "gradeRank": 61,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 53,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 32,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 128,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 126,
+     "standardScore": 150,
+     "classRank": 14,
+     "gradeRank": 86,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 49,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 33,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 126,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 62,
+     "standardScore": 100,
+     "classRank": 28,
+     "gradeRank": 157,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 24,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 16,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 62,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 73,
+     "standardScore": 100,
+     "classRank": 22,
+     "gradeRank": 120,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 31,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 17,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 73,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 70,
+     "standardScore": 100,
+     "classRank": 20,
+     "gradeRank": 122,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 30,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 18,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 70,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 586,
+     "standardScore": 750,
+     "classRank": 13,
+     "gradeRank": 87
+    }
+   ]
+  },
+  {
+   "examName": "第9次月考 · 示例",
+   "examCreateDateTime": "2025-11-26 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 129,
+     "standardScore": 150,
+     "classRank": 12,
+     "gradeRank": 77,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 50,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 32,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 129,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 129,
+     "standardScore": 150,
+     "classRank": 13,
+     "gradeRank": 70,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 52,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 35,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 129,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 123,
+     "standardScore": 150,
+     "classRank": 14,
+     "gradeRank": 77,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 48,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 34,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 123,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 64,
+     "standardScore": 100,
+     "classRank": 23,
+     "gradeRank": 159,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 27,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 15,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 64,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 78,
+     "standardScore": 100,
+     "classRank": 13,
+     "gradeRank": 98,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 31,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 21,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 78,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 77,
+     "standardScore": 100,
+     "classRank": 19,
+     "gradeRank": 105,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 31,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 21,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 77,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 600,
+     "standardScore": 750,
+     "classRank": 12,
+     "gradeRank": 80
+    }
+   ]
+  },
+  {
+   "examName": "第10次月考 · 示例",
+   "examCreateDateTime": "2025-12-09 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 127,
+     "standardScore": 150,
+     "classRank": 9,
+     "gradeRank": 87,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 50,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 33,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 127,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 123,
+     "standardScore": 150,
+     "classRank": 14,
+     "gradeRank": 103,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 48,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 32,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 123,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 129,
+     "standardScore": 150,
+     "classRank": 13,
+     "gradeRank": 77,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 53,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 35,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 129,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 67,
+     "standardScore": 100,
+     "classRank": 22,
+     "gradeRank": 147,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 27,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 18,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 67,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 80,
+     "standardScore": 100,
+     "classRank": 15,
+     "gradeRank": 82,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 31,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 20,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 80,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 81,
+     "standardScore": 100,
+     "classRank": 16,
+     "gradeRank": 105,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 32,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 21,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 81,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 607,
+     "standardScore": 750,
+     "classRank": 11,
+     "gradeRank": 76
+    }
+   ]
+  },
+  {
+   "examName": "第11次月考 · 示例",
+   "examCreateDateTime": "2025-12-16 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 124,
+     "standardScore": 150,
+     "classRank": 11,
+     "gradeRank": 91,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 51,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 29,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 124,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 124,
+     "standardScore": 150,
+     "classRank": 13,
+     "gradeRank": 73,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 49,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 32,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 124,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 124,
+     "standardScore": 150,
+     "classRank": 14,
+     "gradeRank": 77,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 52,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 29,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 124,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 66,
+     "standardScore": 100,
+     "classRank": 25,
+     "gradeRank": 153,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 26,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 18,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 66,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 75,
+     "standardScore": 100,
+     "classRank": 16,
+     "gradeRank": 104,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 29,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 18,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 75,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 77,
+     "standardScore": 100,
+     "classRank": 16,
+     "gradeRank": 102,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 30,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 18,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 77,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 590,
+     "standardScore": 750,
+     "classRank": 13,
+     "gradeRank": 85
+    }
+   ]
+  },
+  {
+   "examName": "第12次月考 · 示例",
+   "examCreateDateTime": "2025-12-21 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 134,
+     "standardScore": 150,
+     "classRank": 7,
+     "gradeRank": 65,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 52,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 34,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 134,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 137,
+     "standardScore": 150,
+     "classRank": 10,
+     "gradeRank": 59,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 57,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 32,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 137,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 134,
+     "standardScore": 150,
+     "classRank": 10,
+     "gradeRank": 55,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 53,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 34,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 134,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 68,
+     "standardScore": 100,
+     "classRank": 24,
+     "gradeRank": 141,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 28,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 15,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 68,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 79,
+     "standardScore": 100,
+     "classRank": 16,
+     "gradeRank": 106,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 31,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 21,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 79,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 80,
+     "standardScore": 100,
+     "classRank": 16,
+     "gradeRank": 94,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 33,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 21,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 80,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 632,
+     "standardScore": 750,
+     "classRank": 9,
+     "gradeRank": 63
+    }
+   ]
+  },
+  {
+   "examName": "第13次月考 · 示例",
+   "examCreateDateTime": "2025-12-28 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 137,
+     "standardScore": 150,
+     "classRank": 7,
+     "gradeRank": 45,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 53,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 34,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 137,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 132,
+     "standardScore": 150,
+     "classRank": 12,
+     "gradeRank": 66,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 52,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 31,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 132,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 139,
+     "standardScore": 150,
+     "classRank": 7,
+     "gradeRank": 43,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 57,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 33,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 139,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 68,
+     "standardScore": 100,
+     "classRank": 23,
+     "gradeRank": 151,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 26,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 17,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 68,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 84,
+     "standardScore": 100,
+     "classRank": 15,
+     "gradeRank": 80,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 32,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 23,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 84,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 75,
+     "standardScore": 100,
+     "classRank": 20,
+     "gradeRank": 128,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 29,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 20,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 75,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 635,
+     "standardScore": 750,
+     "classRank": 9,
+     "gradeRank": 61
+    }
+   ]
+  },
+  {
+   "examName": "第14次月考 · 示例",
+   "examCreateDateTime": "2026-01-09 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 127,
+     "standardScore": 150,
+     "classRank": 15,
+     "gradeRank": 88,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 52,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 34,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 127,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 131,
+     "standardScore": 150,
+     "classRank": 10,
+     "gradeRank": 69,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 50,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 33,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 131,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 133,
+     "standardScore": 150,
+     "classRank": 12,
+     "gradeRank": 50,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 54,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 36,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 133,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 67,
+     "standardScore": 100,
+     "classRank": 21,
+     "gradeRank": 154,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 27,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 15,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 67,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 81,
+     "standardScore": 100,
+     "classRank": 14,
+     "gradeRank": 88,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 32,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 20,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 81,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 78,
+     "standardScore": 100,
+     "classRank": 19,
+     "gradeRank": 110,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 30,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 21,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 78,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 617,
+     "standardScore": 750,
+     "classRank": 11,
+     "gradeRank": 71
+    }
+   ]
+  },
+  {
+   "examName": "第15次月考 · 示例",
+   "examCreateDateTime": "2026-01-17 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 131,
+     "standardScore": 150,
+     "classRank": 13,
+     "gradeRank": 79,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 53,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 30,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 131,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 132,
+     "standardScore": 150,
+     "classRank": 10,
+     "gradeRank": 63,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 53,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 33,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 132,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 139,
+     "standardScore": 150,
+     "classRank": 4,
+     "gradeRank": 50,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 54,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 37,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 139,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 73,
+     "standardScore": 100,
+     "classRank": 20,
+     "gradeRank": 120,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 30,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 19,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 73,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 86,
+     "standardScore": 100,
+     "classRank": 14,
+     "gradeRank": 57,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 33,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 22,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 86,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 80,
+     "standardScore": 100,
+     "classRank": 16,
+     "gradeRank": 104,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 33,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 19,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 80,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 641,
+     "standardScore": 750,
+     "classRank": 9,
+     "gradeRank": 58
+    }
+   ]
+  },
+  {
+   "examName": "第16次月考 · 示例",
+   "examCreateDateTime": "2026-01-28 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 138,
+     "standardScore": 150,
+     "classRank": 10,
+     "gradeRank": 62,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 53,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 36,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 138,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 126,
+     "standardScore": 150,
+     "classRank": 10,
+     "gradeRank": 84,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 53,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 33,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 126,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 130,
+     "standardScore": 150,
+     "classRank": 9,
+     "gradeRank": 64,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 53,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 33,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 130,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 71,
+     "standardScore": 100,
+     "classRank": 22,
+     "gradeRank": 126,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 29,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 16,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 71,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 84,
+     "standardScore": 100,
+     "classRank": 12,
+     "gradeRank": 69,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 34,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 21,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 84,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 77,
+     "standardScore": 100,
+     "classRank": 19,
+     "gradeRank": 109,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 30,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 18,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 77,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 626,
+     "standardScore": 750,
+     "classRank": 10,
+     "gradeRank": 66
+    }
+   ]
+  },
+  {
+   "examName": "第17次月考 · 示例",
+   "examCreateDateTime": "2026-02-03 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 131,
+     "standardScore": 150,
+     "classRank": 8,
+     "gradeRank": 73,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 54,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 32,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 131,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 128,
+     "standardScore": 150,
+     "classRank": 14,
+     "gradeRank": 67,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 50,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 35,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 128,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 135,
+     "standardScore": 150,
+     "classRank": 12,
+     "gradeRank": 39,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 56,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 36,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 135,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 73,
+     "standardScore": 100,
+     "classRank": 17,
+     "gradeRank": 128,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 29,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 20,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 73,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 90,
+     "standardScore": 100,
+     "classRank": 6,
+     "gradeRank": 48,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 37,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 24,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 90,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 79,
+     "standardScore": 100,
+     "classRank": 15,
+     "gradeRank": 113,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 32,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 18,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 79,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 636,
+     "standardScore": 750,
+     "classRank": 9,
+     "gradeRank": 61
+    }
+   ]
+  },
+  {
+   "examName": "第18次月考 · 示例",
+   "examCreateDateTime": "2026-02-15 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 145,
+     "standardScore": 150,
+     "classRank": 4,
+     "gradeRank": 38,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 60,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 37,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 145,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 133,
+     "standardScore": 150,
+     "classRank": 9,
+     "gradeRank": 74,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 52,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 30,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 133,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 121,
+     "standardScore": 150,
+     "classRank": 16,
+     "gradeRank": 105,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 50,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 31,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 121,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 74,
+     "standardScore": 100,
+     "classRank": 21,
+     "gradeRank": 110,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 28,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 19,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 74,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 86,
+     "standardScore": 100,
+     "classRank": 14,
+     "gradeRank": 81,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 33,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 20,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 86,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 85,
+     "standardScore": 100,
+     "classRank": 15,
+     "gradeRank": 74,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 35,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 21,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 85,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 644,
+     "standardScore": 750,
+     "classRank": 8,
+     "gradeRank": 57
+    }
+   ]
+  },
+  {
+   "examName": "第19次月考 · 示例",
+   "examCreateDateTime": "2026-02-25 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 144,
+     "standardScore": 150,
+     "classRank": 4,
+     "gradeRank": 37,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 58,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 38,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 144,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 136,
+     "standardScore": 150,
+     "classRank": 9,
+     "gradeRank": 57,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 52,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 34,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 136,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 130,
+     "standardScore": 150,
+     "classRank": 13,
+     "gradeRank": 77,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 55,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 30,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 130,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 69,
+     "standardScore": 100,
+     "classRank": 23,
+     "gradeRank": 139,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 29,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 18,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 69,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 83,
+     "standardScore": 100,
+     "classRank": 13,
+     "gradeRank": 71,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 34,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 19,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 83,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 90,
+     "standardScore": 100,
+     "classRank": 7,
+     "gradeRank": 58,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 36,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 23,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 90,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 652,
+     "standardScore": 750,
+     "classRank": 8,
+     "gradeRank": 52
+    }
+   ]
+  },
+  {
+   "examName": "第20次月考 · 示例",
+   "examCreateDateTime": "2026-03-07 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 143,
+     "standardScore": 150,
+     "classRank": 6,
+     "gradeRank": 38,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 59,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 36,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 143,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 140,
+     "standardScore": 150,
+     "classRank": 9,
+     "gradeRank": 39,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 55,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 33,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 140,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 126,
+     "standardScore": 150,
+     "classRank": 13,
+     "gradeRank": 75,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 51,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 32,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 126,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 68,
+     "standardScore": 100,
+     "classRank": 23,
+     "gradeRank": 152,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 27,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 16,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 68,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 90,
+     "standardScore": 100,
+     "classRank": 7,
+     "gradeRank": 69,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 36,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 21,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 90,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 84,
+     "standardScore": 100,
+     "classRank": 10,
+     "gradeRank": 64,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 34,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 20,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 84,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 651,
+     "standardScore": 750,
+     "classRank": 8,
+     "gradeRank": 53
+    }
+   ]
+  },
+  {
+   "examName": "第21次月考 · 示例",
+   "examCreateDateTime": "2026-03-15 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 138,
+     "standardScore": 150,
+     "classRank": 8,
+     "gradeRank": 45,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 57,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 31,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 138,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 141,
+     "standardScore": 150,
+     "classRank": 6,
+     "gradeRank": 31,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 58,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 32,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 141,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 130,
+     "standardScore": 150,
+     "classRank": 12,
+     "gradeRank": 53,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 50,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 30,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 130,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 74,
+     "standardScore": 100,
+     "classRank": 17,
+     "gradeRank": 119,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 29,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 19,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 74,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 88,
+     "standardScore": 100,
+     "classRank": 7,
+     "gradeRank": 68,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 34,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 23,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 88,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 84,
+     "standardScore": 100,
+     "classRank": 13,
+     "gradeRank": 80,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 34,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 19,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 84,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 655,
+     "standardScore": 750,
+     "classRank": 8,
+     "gradeRank": 51
+    }
+   ]
+  },
+  {
+   "examName": "第22次月考 · 示例",
+   "examCreateDateTime": "2026-03-24 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 137,
+     "standardScore": 150,
+     "classRank": 6,
+     "gradeRank": 65,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 55,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 33,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 137,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 145,
+     "standardScore": 150,
+     "classRank": 4,
+     "gradeRank": 17,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 60,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 34,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 145,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 131,
+     "standardScore": 150,
+     "classRank": 11,
+     "gradeRank": 75,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 54,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 30,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 131,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 76,
+     "standardScore": 100,
+     "classRank": 20,
+     "gradeRank": 103,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 30,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 20,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 76,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 93,
+     "standardScore": 100,
+     "classRank": 10,
+     "gradeRank": 40,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 38,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 25,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 93,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 85,
+     "standardScore": 100,
+     "classRank": 14,
+     "gradeRank": 72,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 34,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 20,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 85,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 667,
+     "standardScore": 750,
+     "classRank": 7,
+     "gradeRank": 44
+    }
+   ]
+  },
+  {
+   "examName": "第23次月考 · 示例",
+   "examCreateDateTime": "2026-04-02 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 148,
+     "standardScore": 150,
+     "classRank": 4,
+     "gradeRank": 28,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 59,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 38,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 148,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 145,
+     "standardScore": 150,
+     "classRank": 6,
+     "gradeRank": 29,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 56,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 37,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 145,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 132,
+     "standardScore": 150,
+     "classRank": 9,
+     "gradeRank": 70,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 52,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 31,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 132,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 72,
+     "standardScore": 100,
+     "classRank": 22,
+     "gradeRank": 123,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 28,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 20,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 72,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 90,
+     "standardScore": 100,
+     "classRank": 8,
+     "gradeRank": 46,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 36,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 21,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 90,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 83,
+     "standardScore": 100,
+     "classRank": 16,
+     "gradeRank": 81,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 35,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 20,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 83,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 670,
+     "standardScore": 750,
+     "classRank": 6,
+     "gradeRank": 43
+    }
+   ]
+  },
+  {
+   "examName": "第24次月考 · 示例",
+   "examCreateDateTime": "2026-04-08 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 142,
+     "standardScore": 150,
+     "classRank": 8,
+     "gradeRank": 37,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 56,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 35,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 142,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 141,
+     "standardScore": 150,
+     "classRank": 8,
+     "gradeRank": 41,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 55,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 34,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 141,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 132,
+     "standardScore": 150,
+     "classRank": 12,
+     "gradeRank": 63,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 51,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 32,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 132,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 79,
+     "standardScore": 100,
+     "classRank": 13,
+     "gradeRank": 99,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 33,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 20,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 79,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 89,
+     "standardScore": 100,
+     "classRank": 11,
+     "gradeRank": 63,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 35,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 22,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 89,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 92,
+     "standardScore": 100,
+     "classRank": 7,
+     "gradeRank": 57,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 36,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 25,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 92,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 675,
+     "standardScore": 750,
+     "classRank": 6,
+     "gradeRank": 40
+    }
+   ]
+  },
+  {
+   "examName": "第25次月考 · 示例",
+   "examCreateDateTime": "2026-04-17 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 143,
+     "standardScore": 150,
+     "classRank": 8,
+     "gradeRank": 33,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 56,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 37,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 143,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 142,
+     "standardScore": 150,
+     "classRank": 6,
+     "gradeRank": 23,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 58,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 38,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 142,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 125,
+     "standardScore": 150,
+     "classRank": 11,
+     "gradeRank": 71,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 49,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 30,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 125,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 77,
+     "standardScore": 100,
+     "classRank": 19,
+     "gradeRank": 120,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 30,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 20,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 77,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 89,
+     "standardScore": 100,
+     "classRank": 7,
+     "gradeRank": 63,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 36,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 21,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 89,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 93,
+     "standardScore": 100,
+     "classRank": 8,
+     "gradeRank": 32,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 37,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 24,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 93,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 669,
+     "standardScore": 750,
+     "classRank": 6,
+     "gradeRank": 43
+    }
+   ]
+  },
+  {
+   "examName": "第26次月考 · 示例",
+   "examCreateDateTime": "2026-04-22 08:30",
+   "papers": [
+    {
+     "subjectName": "语文",
+     "userScore": 149,
+     "standardScore": 150,
+     "classRank": 1,
+     "gradeRank": 32,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 60,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 36,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 149,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "数学",
+     "userScore": 146,
+     "standardScore": 150,
+     "classRank": 6,
+     "gradeRank": 38,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 58,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 35,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 146,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "英语",
+     "userScore": 123,
+     "standardScore": 150,
+     "classRank": 16,
+     "gradeRank": 75,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 50,
+       "standard": 60
+      },
+      {
+       "name": "主观题",
+       "score": 28,
+       "standard": 38
+      },
+      {
+       "name": "卷面",
+       "score": 123,
+       "standard": 150
+      }
+     ]
+    },
+    {
+     "subjectName": "物理",
+     "userScore": 78,
+     "standardScore": 100,
+     "classRank": 19,
+     "gradeRank": 88,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 32,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 19,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 78,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "化学",
+     "userScore": 85,
+     "standardScore": 100,
+     "classRank": 9,
+     "gradeRank": 74,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 35,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 20,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 85,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "生物",
+     "userScore": 95,
+     "standardScore": 100,
+     "classRank": 9,
+     "gradeRank": 23,
+     "parts": [
+      {
+       "name": "客观题",
+       "score": 38,
+       "standard": 40
+      },
+      {
+       "name": "主观题",
+       "score": 23,
+       "standard": 25
+      },
+      {
+       "name": "卷面",
+       "score": 95,
+       "standard": 100
+      }
+     ]
+    },
+    {
+     "subjectName": "总分",
+     "userScore": 676,
+     "standardScore": 750,
+     "classRank": 6,
+     "gradeRank": 39
+    }
+   ]
+  }
+ ]
+}

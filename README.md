@@ -1,4 +1,5 @@
 # **SCORE_FIGHTER_kurumichan-**
+老实看成绩，很枯燥吧～ (∠・ω< )⌒★
 可以将你的扫福瑞智学网成绩画成一条惊心动魄的k线喵
 ## 使用方法
 ### 1.打开智学网
@@ -11,5 +12,6 @@
 作为一条k线，还是要得有点波澜才刺激（doge）
 
 so,还是要尽量多的数据才有更好的效果喵
-大概效果就见https://tsyz-kurumichan-scorefighter.pages.dev/吧
-老实看成绩，很枯燥吧～ (∠・ω< )⌒★
+
+大概效果就见https://tsyz-kurumichan-scorefighter.pages.dev/
+

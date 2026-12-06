@@ -9,4 +9,7 @@
 在将[snippet.js](snippet.js)输入控制台后一段时间就会输出一个.json文件，直接将其导入数据就可以了
 ## 注意事项
 作为一条k线，还是要得有点波澜才刺激（doge）
+
 so,还是要尽量多的数据才有更好的效果喵
+大概效果就见https://tsyz-kurumichan-scorefighter.pages.dev/吧
+老实看成绩，很枯燥吧～ (∠・ω< )⌒★
